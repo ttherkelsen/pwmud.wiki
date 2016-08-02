@@ -2,7 +2,7 @@ The general consensus among Python developers is that you can't sandbox cPython 
 
 The only security mechanism I have chosen to implement is a fairly simple safeguard against accidentally locking up the mud (since it is single-threaded by design) with infinite loops.
 
-So how do you secure your pwmud?  Not very, I'm afraid ;-)
+So how secure is your pwmud?
 
 The short answer is, don't ever give anyone access to run custom code.  As long as the only way to interface with the MUD is through commands, the MUD remains secure.
 

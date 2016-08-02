@@ -4,4 +4,8 @@ The only security mechanism I have chosen to implement is a fairly simple safegu
 
 So how do you secure your pwmud?  Not very, I'm afraid ;-)
 
-The short answer is, don't ever give anyone access to run custom code.  The core lib that comes with pwmud does not have an explicit permission for the commands that allow execution of arbitrary code for this exact reason -- only superusers are allowed that privilege.
+The short answer is, don't ever give anyone access to run custom code.  As long as the only way to interface with the MUD is through commands, the MUD remains secure.
+
+The core lib that comes with pwmud does not have an explicit permission that allows execution of arbitrary code for this exact reason -- only superusers are allowed that privilege (and you can only be granted superuser access by editing the pwmud config file which is not readable from within the mud for a reason).
+
+Of course, realistically, you are probably going to have to give some people permission to upload their own code.  My recommendation is to let each of your devs have their own instance of pwmud so that when they break the MUD (accidentally or deliberately) they only break their own copy.  Your devs would then submit code which you can review before putting into the primary copy of your MUD.

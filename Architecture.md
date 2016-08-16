@@ -1,4 +1,4 @@
-Think of pwmud as an onion, with each layer adding more and more abstracted behaviour.
+PWMud is heavily inspired by the LPC tradition of mud drivers (lpmud, mudos, dgd, etc).  Think of pwmud as an onion, with each layer adding more and more abstracted behaviour.
 
 The innermost layer is the Engine.  Its job is to interface with the OS (accepting inbound TCP connections, writing object state dumps to disk, loading class definitions from disk, instantiating objects, etc).  The Engine offers a controlled environment in which to host your MUD's data (in the form of objects), by providing a set of engine functions (efuns) which allows the objects to interact with the Engine in a safe manner.  However, this being Python, safety is largely a matter of convention.  Read the chapter on security for more information.  
 

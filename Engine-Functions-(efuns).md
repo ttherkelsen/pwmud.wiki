@@ -1,6 +1,6 @@
 This is a list of the efuns which are currently exposed to all objects by being injected into `__builtins__`.  Note that all paths are relative to the root path defined when starting pwmud.  Also, the Controller object can define overrides for these functions.
 
-load_class(path) - load the class specified by path and return it.  Used in class definitions to subclass another class (or classes).  Note that load_class() will not load a class if it is already in memory.  See the chapter on code upgrade for more information.
+load_class(path) - load the class specified by path and return it.  Used in class definitions to subclass another class (or classes).  Note that load_class() will not reload a class if it is already in memory.  See the chapter on code upgrade for more information.
 
 send_message(connectionid, message) - used to send a message to the client connected at connectionid.
 

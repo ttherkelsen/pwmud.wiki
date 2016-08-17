@@ -20,6 +20,6 @@ The only code the class file should contain is the class definition.  No import 
 
 The class code itself is subject to the following restrictions:
 
-* no __init__ should be defined; after the engine has initialised the object, create() will be called.
+* no `__init__` should be defined; after the engine has initialised the object, create() will be called.
 * any object attributes that needs to be persistent, must be properties (FIXME: exactly how is TBD)
 * 

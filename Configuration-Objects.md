@@ -1,6 +1,7 @@
 A configuration object follows this EBNF:
 
 In short:
+* Configuration objects are loaded using the fun load_data()
 * The file is read line by line
 * Space is the the only valid whitespace character, and it is always optional to use whitespace
 * All characters following a '#' character are ignored, including the '#'
@@ -12,3 +13,4 @@ In short:
 * Valid compound types: lists ([ 1, 2, 3 ]), dictionaries ({ 1: 3, "foo": "bar" }
 * Two (or more) string definitions only separated by whitespace and/or empty lines will be concatenated into one large string, for example `a = "for" "bar"` is the same as `a = "foobar"`
 * You can create a hierarchy of configuration objects by using the '.' character in names.  For example `a.b = 42` will return a configuration object with only the name `a` in it; the value of a is then another configuration object with a single name `b` in it that has the value 42.
+* Another Configuration object can be included using `:<path>:`, for example `:/conf/words:`.  The path can be relative, in which case it is relative to the current configuration file's path.  Note that the other Configuration object will be loaded and compiled on its own, but will be copied into the current Configuration object.  If the other Configuration object is changed on disk later, these changes will not be reflected in the current Configuration object.

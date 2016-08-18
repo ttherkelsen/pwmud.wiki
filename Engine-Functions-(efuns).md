@@ -12,4 +12,5 @@ clone_object(path) - create a new copy of the object specified by path and retur
 
 call_delay(object, method, delay, *args, **kwargs) - call method in object after delay milliseconds, passing along any *args and **kwargs specified to the method. A delay of 0 will cause the method to be called as soon as the current execution thread finishes and any engine housekeeping tasks are done.  Delayed calls created in the same execution thread with the same delay, are not guaranteed to be called in the order they were added.
 
-this_connection() - returns the connectionid of the connection that started the current execution thread.  If the current
+this_connection() - returns the connectionid of the connection that started the current execution thread.  If the current thread originated from the engine (eg., call_delay() or user disconect), this_connection() will return None.
+

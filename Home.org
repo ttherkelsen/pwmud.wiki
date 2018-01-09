@@ -1,3 +1,0 @@
-Welcome to the pwmud wiki!
-
-The pages found here represent a brain dump of ideas, and as such, do not necessarily reflect the nature of implemented code.  Some ideas are how I would like to do things under ideal circumstances.

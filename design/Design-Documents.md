@@ -10,4 +10,4 @@ Why have I embarked on this one-man-army hobby project?  The market for text/asc
 
 The answer is simple, coding is my creative outlet, and this project will provide a near-limitless source of both Python and Javascript code to write.
 
-Please consult the sidebar for further topics.
+Please consult the sidebar on the right for further topics.

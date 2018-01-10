@@ -1,4 +1,4 @@
-# Welcome to the pwmud wiki! #
+## Welcome to the pwmud wiki!
 
 The pages found here represent information in two categories:
 

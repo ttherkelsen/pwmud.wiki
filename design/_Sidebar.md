@@ -1,5 +1,3 @@
-test 1
+Core concepts:
+* [[Architecture]]
 
-test 2
-
-test 3

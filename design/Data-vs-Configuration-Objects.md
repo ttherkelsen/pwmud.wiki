@@ -1,3 +1,0 @@
-Data objects are highly controlled (only superusers have write access) as they are read as-is and the data in them is implicitly trusted, similar to how the code in class files is implicitly trusted.  Because of this, they are just as dangerous as code.  Data objects are mostly created automatically by the engine during object state dumps, but they can be created manually by "compiling" Configuration objects.
-
-Configuration objects follow a simple Python-like syntax and are parsed as text.  This means that restrictions on size and complexity of the resulting data can be enforced.

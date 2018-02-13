@@ -1,6 +1,6 @@
 Safeguards currently implemented:
 
-* Infinite loops will be broken with thread.interrupt_main() (ie., will raise KeyboardInterrupt in the main thread).  This is the only cross-platform way of doing it.  It is not perfect, but it does guard against accidentally locking up PWMud with an infinite or very long-running loop.
+* Infinite loops will be broken with thread.interrupt_main() (ie., will raise KeyboardInterrupt in the main thread).  This is the only cross-platform way of doing it.  It is not perfect, but it does guard against accidentally locking up PWMud with an infinite or very long-running pure-python loop.
 
 Safeguards not currently implemented:
 

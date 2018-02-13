@@ -1,4 +1,5 @@
-`def exec_timed(code, context, timeout_secs):
+```python
+def exec_timed(code, context, timeout_secs):
     """
     Dynamically execute 'code' using 'context' as the global enviroment.
     SafeEvalTimeoutException is raised if execution does not finish within
@@ -22,4 +23,5 @@
         exec code in context
         signal_finished = True
     except KeyboardInterrupt:
-        raise SafeEvalTimeoutException(timeout_secs)`
+        raise SafeEvalTimeoutException(timeout_secs)
+```

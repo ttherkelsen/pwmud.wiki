@@ -1,6 +1,6 @@
 The general consensus among Python developers is that you can't sandbox cPython in cPython due to the highly dynamic and introspective nature of the language.  You can only sandbox the cPython process using OS security mechanisms.
 
-The only security mechanism I have chosen to implement is a fairly simple safeguard against accidentally locking up the mud (since it is single-threaded by design) with infinite loops.
+The only security mechanism I have chosen to implement is a fairly {{simple safeguard|Code-Safeguards}} against accidentally locking up the mud (since it is single-threaded by design) with infinite loops.
 
 So how secure is your pwmud?
 

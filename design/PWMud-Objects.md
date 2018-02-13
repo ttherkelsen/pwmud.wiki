@@ -3,7 +3,7 @@ Objects in pwmud are subject to rules and restrictions that normal Python object
 1. Ensure that pwmud is able to perform runtime, transparent code upgrades of objects (ie., replace the class of instantiated objects, without otherwise changing the object)
 1. Ensure that pwmud is able to observe and control game state for purpose of object persistence across restarts of pwmud.
 
-The class definitions for objects are always stored on disk and have the extension ".py".  Class files always only contain one class definition, which must be named the same as the basename of the file, excluding the extension.  Example: If you have filename "/game/library/item/weapon/sword.py" then the class name in the file must be "sword".  An object created from the class will be named full class file's path, excluding the extension, suffixed "#<unique id>".  In this example an object name could be "/game/library/item/weapon/sword#511". 
+The class definitions for objects are always stored on disk and have the extension ".py".  Class files always only contain one class definition, which must be named the same as the basename of the file, excluding the extension.  Example: If you have filename "/game/library/item/weapon/sword.py" then the class name in the file must be "sword".  An object created from the class will be named with the full class file's path, excluding the extension, suffixed "#<unique id>".  In this example an object name could be "/game/library/item/weapon/sword#511". 
 
 For the purpose of extending other classes, load_class() must be used.  Continuing the example, suppose our sword class extends item, then the class statement would look like this:
 

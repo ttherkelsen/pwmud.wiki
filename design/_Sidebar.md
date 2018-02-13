@@ -12,5 +12,8 @@ Important Objects:
 Workflows:
 * [[Boot Sequence|Boot-Sequence]]
 
+Code Snippets:
+* [[How to break infinite loops|Snippet-Infinite-Loop]]
+
 Efuns:
 * [[Engine-Functions-(Efuns)]]

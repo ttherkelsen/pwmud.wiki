@@ -11,6 +11,7 @@ Important Objects:
 
 Workflows:
 * [[Boot Sequence|Boot-Sequence]]
+* [[Load Class|Load-Class]]
 
 Code Snippets:
 * [[How to break infinite loops|Snippet-Infinite-Loop]]

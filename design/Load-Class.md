@@ -36,6 +36,6 @@ The phrase "will cause early exit" means terminating the workflow by raising an 
 5) Save sha256 digest of source code before it is modified
 5) Modify source code so that any load_class("xxx") in the class definition are altered to load_class("xxx#guid") based on which classes the current class directly extends.  This is needed to ensure that when the class is loaded again after a restart of PWMud, that the exactly same class is constructed.
 6) Update class dependency tree.  The classes the current class directly extends will have the current class added to their dependency lists.
-7) Add class to class list as "<name>#<new guid>" = (class object, source code, file timestamp, sha256 digest, empty class dependency list)
-7) Update class list "<name>" = "<name>#<new guid>" so that we always have a pointer to the newest version of the class.
+7) Add class to class list as "\<name>#\<new guid>" = (class object, source code, file timestamp, sha256 digest, empty class dependency list)
+7) Update class list "\<name>" = "\<name>#\<new guid>" so that we always have a pointer to the newest version of the class.
 8) Return class object

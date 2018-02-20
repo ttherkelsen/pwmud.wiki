@@ -21,8 +21,8 @@ This is used to load a specific instance of a class.  It is only used as part of
 Without this function, there would be no way to load a new version of a class if it has been changed on disk.
 
 1) If class is not loaded, skip to step 1) of common workflow
-2) Compare sha256 digest of file from disk (or database, etc) with digest stored for newest version of loaded class.
-3) If digest is different, skip to step 1) of common workflow
+2) Compare timestamp then sha256 digest of file from disk (or database, etc) with digest stored for newest version of loaded class.
+3) If either timestamp or sha256 is different, skip to step 1) of common workflow
 4) Return previously loaded class
 
 ### Common workflow steps to load class from disk

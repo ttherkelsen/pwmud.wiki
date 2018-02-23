@@ -17,12 +17,12 @@ handling a connection, the new connection will immediately be aborted.
 If an exception is raised from `network_connect()`, the connection will
 immediately be aborted.
 
-After `network_connect()` returns a delay of `MAXTIME_INITIAL_CONNECTION`
+After `network_connect()` returns,  a delay of `MAXTIME_INITIAL_CONNECTION`
 (default 5 seconds) is begun.  If the connection is still in the
 initial stage when this delay times out, the connection will be
 aborted.
 
-A message it sent to the client:
+A message is also sent to the client:
 
     type: version
     msg: <a version string>

@@ -13,6 +13,10 @@ Workflows:
 * [[Boot Sequence|Boot-Sequence]]
 * [[Load Class|Load-Class]]
 
+Corelib:
+* [[Types of Classes|Class-Types]]
+* [[Connection Stages|Connection-Stages]]
+
 Code Snippets:
 * [[How to break infinite loops|Snippet-Infinite-Loop]]
 

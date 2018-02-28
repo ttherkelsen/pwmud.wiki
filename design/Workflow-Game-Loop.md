@@ -1,5 +1,6 @@
 Pseudo code for the main game loop.
 
+```
 loop forever:
    if controlled shutdown requested:
      break out of loop and do controlled shutdown
@@ -9,3 +10,4 @@ loop forever:
    act on socket activity if any
    run MAX_DELAYED_CALLS pending delayed calls
    run MAX_OBJECT_SAVES pending object saves
+```

@@ -26,8 +26,8 @@ Efuns:
 * [[Engine-Functions-(Efuns)]]
 
 Frontend Client:
-* [[Client/Server Communication|Frontend-Message-Types.md]]
-* [[Terminal Commands|Frontend-Terminal-Commands.md]]
-* [[User Interactions|Frontend-UX.md]]
+* [[Client/Server Communication|Frontend-Message-Types]]
+* [[Terminal Commands|Frontend-Terminal-Commands]]
+* [[User Interactions|Frontend-UX]]
 * [[Rendering|Frontend-Rendering]]
 

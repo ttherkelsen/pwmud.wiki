@@ -2,7 +2,7 @@ This document describes how output parsing works in the corelib.
 
 Any object that wish to parse output (even if it is not interactive,
 that is, network connected to a client), must extend the output
-class.
+mixin.
 
 The goal of parsing output is to make things like changing text
 colour, text wrapping, and more advanced features like tables or

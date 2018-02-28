@@ -29,12 +29,12 @@ The following rules apply to the text parsing:
     would be seen as one text token, and thus would be wrapped as one
     "word":
 
-       abc<white>def</white>ghi
+        abc<white>def</white>ghi
 
     While this string would be seen as three text tokens, and thus
     could be wrapped between any of them:
 
-       abc <white>def</white> ghi
+        abc <white>def</white> ghi
 
   * If a text token is longer than the width of the screen, it will be
     wrapped to match the width of the screen.
@@ -48,22 +48,22 @@ The following rules apply to the text parsing:
         line.
 
   * Command start tokens are defined as "<" command ">", for example
-    "<white>".  The effect of the command is applied until the
+    `"<white>"`.  The effect of the command is applied until the
     corresponding end token is seen.  End tokens are defined as "</"
-    command ">", for example "</white>".  A token can be started and
-    ended in the same token by ending it with "/", for example "<br/>"
+    command ">", for example `"</white>"`.  A token can be started and
+    ended in the same token by ending it with "/", for example `"<br/>"`.
 
-  * To output a "<" character, use the entity "&lt;".  To insert a ">"
-    character, use the entity "&gt;".  To insert a "&" character, use
-    the entity "&amp;".
+  * To output a "<" character, use the entity `&lt;`.  To insert a ">"
+    character, use the entity `&gt;`.  To insert a "&" character, use
+    the entity `&amp;`.
 
-Output parsing is used by calling self.output(str) one or more times
+Output parsing is used by calling `self.output(str)` one or more times
 to build an output stream.  You cannot split a command token over
-multiple calls to output(); however you do not need to have start and
-end command tokens in the same call to output().
+multiple calls to `output()`; however you do not need to have start and
+end command tokens in the same call to `output()`.
 
 To finish the output stream and send it to the connected client, call
-self.send_output().
+`self.send_output()`.
 
 Finishing the output stream will perform the following actions:
 
@@ -84,23 +84,22 @@ yet ended, and what the default values are.
 A note on the implementation of the text parser: While there are
 HTML/XML parsers in the Python standard library which could be used
 for the purpose, I have chosen to write my own parser, which uses
-string.split().  The reasons for this are primarely because I don't
+string.split().  The reasons for this are primarily because I don't
 care about trying to salvage malformed text, secondly because I want
 to be able to deliver more detailed error messages when the
 syntax/format is not being followed, and finally because split() is
-more effecient than reading data character by character.
+more efficient than reading data character by character.
 
 The rest of this document describes command tokens.
 
-<p>text</p>
+`<p>text</p>`  
 All text inside this token is seen as a single paragraph.  Two newline
 characters are inserted where this token ends.
 
-<br/> (<br></br>)
+`<br/>` (`<br></br>`)  
 Insert a single newline where this token ends.
 
-<colour fg=RGBA bg=RGBA>text</colour>
-
+`<colour fg=RGBA bg=RGBA>text</colour>`  
 Print text in the foreground and background colours specified.  RGBA
 is 4 2-digit hex numbers, for Red, Green, Blue and Alpha channel (how
 transparent the colour is).  The alpha channel can be skipped, in which
@@ -108,20 +107,19 @@ case it will be assumed to be ff (255 - fully oblique).  White is
 ffffffff (or just ffffff).  Black is 000000ff (or just 000000).
 Either the fg or bg attribute can be skipped, but not both.
 
-<COLOUR>text</COLOUR>
-
-Shorthand for <colour fg=RGBA>text</colour>.  Replace COLOUR and RGBA
+`<COLOUR>text</COLOUR>` (e.g., `<red>text</red>`)
+Shorthand for `<colour fg=RGBA>text</colour>`.  Replace COLOUR and RGBA
 with entries from this list: (FIXME: Complete this list based on xterm
 ANSI colours)
 
-  COLOUR   RGBA
-  white    ffffffff
-  black    000000ff
-  blue
-  red
-  yellow
-  cyan
-  magenta
-  orange
-  grey
-  
+|  COLOUR  |   RGBA   |
+| -------- | -------- |
+|  white   | ffffffff |
+|  black   | 000000ff |
+|  blue    | |
+|  red     | |
+|  yellow  | |
+|  cyan    | |
+|  magenta | |
+|  orange  | |
+|  grey    | |

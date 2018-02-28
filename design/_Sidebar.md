@@ -11,6 +11,7 @@ Important Objects:
 
 Workflows:
 * [[Boot Sequence|Boot-Sequence]]
+* [[Main Loop|Workflow-Game-Loop]]
 * [[Load Class|Load-Class]]
 
 Corelib:
@@ -25,4 +26,8 @@ Efuns:
 * [[Engine-Functions-(Efuns)]]
 
 Frontend Client:
+* [[Client/Server Communication|Frontend-Message-Types.md]]
+* [[Terminal Commands|Frontend-Terminal-Commands.md]]
+* [[User Interactions|Frontend-UX.md]]
 * [[Rendering|Frontend-Rendering]]
+

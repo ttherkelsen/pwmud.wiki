@@ -4,6 +4,7 @@ Core concepts:
 * [[PWMud Objects|PWMud-Objects]]
 * [[Security]]
 * [[Configuration Objects|Configuration-Objects]]
+* [[File Access|File-Access]]
 
 Important Objects:
 * [[The Controller Object|The-Controller-Object]]

@@ -1,3 +1,4 @@
-[Design documents](Design-Documents)
+[Design documents](Design-Documents)  
+[Manuals](Manuals)  
+[Roadmap](Roadmap)
 
-[Manuals](Manuals)

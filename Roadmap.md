@@ -9,4 +9,7 @@ This page describes the short and long term goals of PWMud.
 - [ ] *Corelib* Implement user creation/authentication.
 - [ ] *Corelib* Implement basic command parsing.
 
+
 # Long Term
+
+- [ ] *Gamelib* Create a simple olskool MUD adventure game using PWMud.

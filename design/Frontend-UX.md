@@ -17,6 +17,7 @@ defined.  Only the top of the stack will respond to input.
 
 For example, say you have your terminal setup like this:
 
+```
    +-------------------+
    |                   |
    |  Output Window A  |
@@ -24,10 +25,12 @@ For example, say you have your terminal setup like this:
    +-------------------+
    |  Input Window B   |
    +-------------------+
+```
 
 At this point, the input stack only contains ( B ).  Now, a popup
 window is added:
 
+```
    +-------------------+
    |  +-------------+  |
    |  | Popup C     |  |
@@ -35,6 +38,7 @@ window is added:
    +-------------------+
    |  Input Window B   |
    +-------------------+
+```
 
 The input stack is now ( C, B ), which means all keyboard input is
 effectively sent to the popup window; once the popup window is closed,
@@ -45,12 +49,12 @@ The input stack starts out empty; it is the server's responsibility to
 add to it as necessary.  This is done with the command push_input
 which always pushes a new input handler to the top of the input stack:
 
-  cmd: push_input
-  data:
-    id: <string, only used for identification purposes>
-    terminal: <id of terminal>
-    window: <id of window>
-    mode: 'line' or 'char'
+    cmd: push_input
+    data:
+      id: <string, only used for identification purposes>
+      terminal: <id of terminal>
+      window: <id of window>
+      mode: 'line' or 'char'
 
 Removing from the input stack is done with pop_input, if done without
 an id, it will pop off the top of the input stack.

@@ -24,7 +24,7 @@ sent in the previous query message.
 
 response - See query.
 
-<command> - This type is sent only from the server and is a direct
+`<command>` - This type is sent only from the server and is a direct
 instruction to the client.  For example, to add a terminal
 (add_terminal), to connect to a different server (server_connect), or
 to change text colour in the active window (text_colour).

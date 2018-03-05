@@ -20,8 +20,6 @@
 
 `create_object()` is used to create new objects and it is one of the few ways to bring new code (and data) into a running instance of PWMud.
 
-Regardless of type chosen, the resulting object will always be an object, based on an instantiated Python class.
-
 ### Naming Objects
 
 Per default, an object will be named `<path>#<guid>` once it is created.  So, for example, if you called
@@ -41,7 +39,10 @@ Since default names always begin with the `"/"` character, convention says it is
 
 ### Types of Objects
 
-There are two types of objects: `python` and `config`.  If not specified using the `type` parameter, `create_object()` will create a `python` object.  The rules surrounding each type of object are outlined below.
+There are two types of objects: `python` and `config`.  If not specified using the `type` parameter, `create_object()` will create a `python` object.
+
+Regardless of type chosen, the resulting object will always be an object, based on an instantiated Python class.
+The rules surrounding each type of object are outlined below.
 
 #### `python`
 

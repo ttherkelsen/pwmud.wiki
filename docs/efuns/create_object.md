@@ -22,7 +22,7 @@
 
 ### Naming Objects
 
-Per default, an object will be named `<path>#<guid>` once it is created.  So, for example, if you called
+Per default, the object will be named `<path>#<guid>` once it is created.  So, for example, if you called
 
 ```python
 create_object("/foo/bar/baz")

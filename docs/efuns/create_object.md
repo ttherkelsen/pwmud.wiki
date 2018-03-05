@@ -1,6 +1,6 @@
 ## Synopsis
 
-`create_object` - Create an object, based on a class or data file.
+`create_object` - Create an object based on a class or data file.
 
 ## API
 

@@ -10,7 +10,7 @@
   Must be a string containing a valid path (FIXME: link to doc file describing what a valid path is).
 
   `name`  
-  Optional string, default value None.  See Naming Objects below.
+  Optional string, default value None.  See [Naming Objects](create_object#naming-objects) below.
 
   `type`  
   Optional string, default value "python".  See Types of Objects below.

@@ -43,7 +43,7 @@ There are two types of objects: `python` and `config`.  If not specified using t
 
 #### `python`
 
-The `path` parameter is suffixed `".py"` and the resulting file is assumed to contain Python code, specifically a class definition suitable to be loaded into PWMud.  Please see [PWMud Objects](PWMud-Objects) for more information.
+The `path` parameter is suffixed `".py"` and the resulting file is assumed to contain Python code, specifically, a class definition suitable to be loaded into PWMud.  Please see [PWMud Objects](PWMud-Objects) for more information.
 
 #### `config`
 

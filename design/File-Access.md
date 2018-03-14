@@ -15,4 +15,4 @@ object_paths = [
 ]
 ```
 
-And you call `create_object("/core/objects/account")`, then the Engine will first look in the `corelib.zip` for a file with the path `"core/objects/account.py"`.  If no file is found, then the Engine will look for a file with the path `"/opt/pwmud/gamedata/core/objects/account.py"`.  If that can't be found, the Engine will raise a FileNotFound exception.
+And you call `create_object("/core/objects/account")`, then the Engine will first look in the `corelib.zip` zip file for a file with the path `"core/objects/account.py"`.  If no file is found, then the Engine will look for a file with the path `"/opt/pwmud/gamedata/core/objects/account.py"`.  If that can't be found, the Engine will raise a FileNotFound exception.

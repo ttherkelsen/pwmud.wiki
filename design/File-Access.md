@@ -2,7 +2,7 @@ As part of its design, PWMud does not allow generic, direct file access.  From t
 
 The only way you can bring new code (and data) into a running PWMud is by using efuns like [`create_object`](create_object) which manipulates objects, or by adding the data by using APIs inside the library (which stores the data in objects).
 
-So how do efuns know where to look for things, whether it is class definitions or configuration object?
+So how do efuns know where to look for things, whether it is class definitions or configuration objects?
 
 When you start PWMud (FIXME: Create manual for how to start PWMud), you must specify a list of paths, called object_paths (FIXME: Create link to manual about the config module, specifically the object_paths section).  The Engine traverses this list, in order, until a matching file is found.
 

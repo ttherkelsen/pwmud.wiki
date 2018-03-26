@@ -23,6 +23,8 @@ The only code the class file should contain is the class definition.  No import 
 
 The class code itself is subject to the following restrictions:
 
-* no `__init__` should be defined; after the engine has initialised the object, create() will be called.
-* all non-callable object attributes must be defined using class private naming (eg., `__weight`).  This is not done to make the attribute private or hidden, but purely to minimise the risk of accidentally overwriting an existing attribute from a subclass.
-* 
+* The class must extend, either directly or indirectly, the Core class (`/core/classes/core`).
+* No `__init__` should be defined; after the engine has initialised the object, create() will be called.
+* All non-callable object attributes must be defined using class private naming (eg., `__weight`).  This is not done to make the attribute private or hidden, but purely to minimise the risk of accidentally overwriting an existing attribute from a subclass.
+* Code must only directly access non-callable attributes defined in the current class.  If an attribute from a subclass must be changed, it must be done through calling the appropriate `set_xxx()` method in the subclass.
+* Code must never directly access any attribute (callable or not) on external objects.  Always use `call_object()` for this.

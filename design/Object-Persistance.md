@@ -37,7 +37,10 @@ The disadvantage with this incremental approach is that you have to run
 periodic clean-ups of the save files to reduce their numbers and thus
 loading times.
 
-# Core Object
+## Core Object
 
-FIXME: Decide mechanism for detecting "dirty" attributes
+Through `__setattr__()`, the Core object flags all accesses to setting values on attributes.  This causes the `__dirty` dict to be set for that attribute with `self.__dirty[attrib] = self.__dirty.get(attrib, 0) + 1`.  The attribute `__dirty_count` is also incremented by 1.
+
+When the Core object initialises, `__last_save` is set to `None`.  Whenever 
+
 FIXME: How to deal with very large data structures?

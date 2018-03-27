@@ -6,7 +6,7 @@ Only [PWMUD objects](PWMUD-Objects) are saved.
 A [PWMUD object](PWMUD-Objects) is a standard Python object that extends the Core 
 object and has been instantiated through using one of the object efuns such as [`create_object()`](create_object).
 
-The Core object uses a mechanism (see blow) which
+The Core object uses a mechanism (see below) which
 allows each object to maintain a list of which of its attributes have
 been changed since the last save and thus need to be saved the next
 time it is the object's turn to be saved.
@@ -28,14 +28,16 @@ factors:
   longer an object has been pending a save, the higher priority it
   will get in the save queue.
 
-When an object is saved, the data is appended to the object's save
-file.  The idea is that only changes are saved and by appending you
-avoid having to rewrite the entire file as most objects will only have
+When an object is saved, the data is created in a new file associated to the object.
+The idea is that only changes are saved and by creating a new file you
+avoid having to rewrite a single file as most objects will only have
 a few attributes changed in its life cycle.
 
-The disadvantage with the incremental approach is that you have to run
-periodic clean-ups of the save files to reduce their size and thus
+The disadvantage with this incremental approach is that you have to run
+periodic clean-ups of the save files to reduce their numbers and thus
 loading times.
+
+# Core Object
 
 FIXME: Decide mechanism for detecting "dirty" attributes
 FIXME: How to deal with very large data structures?

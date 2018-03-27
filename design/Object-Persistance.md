@@ -39,8 +39,17 @@ loading times.
 
 ## Core Object
 
-Through `__setattr__()`, the Core object flags all accesses to setting values on attributes.  This causes the `__dirty` dict to be set for that attribute with `self.__dirty[attrib] = self.__dirty.get(attrib, 0) + 1`.  The attribute `__dirty_count` is also incremented by 1.
+Through `__setattr__()`, the Core object flags all accesses to setting values on attributes.  This causes the `__dirty` set to have that attribute added `self.__dirty.add(attrib)`.  The attribute `__dirty_count` is also incremented by 1.  If `__dirty_count` was previously 0, then a callback is made to the engine that puts the object's name in the set of dirty objects.
 
-When the Core object initialises, `__last_save` is set to `None`.  Whenever 
+Changes to the Core object attributes that govern persistence are never saved, and thus don't set the dirty flag.
+
+When the Core object initialises, `__last_save` is set to `None`, `__dirty` is set to the empty set, and `__dirty_count` is set to `0`.
+
+Whenever the engine saves an object, `__last_save` is set to the current epoch timestamp, `__dirty_count` is reset to 0, and `__dirty` is reset to the empty set.
+
+## Engine interface
+
+Each game loop, if it has been at least `persist_min_interval` seconds (float number, eg., 0.1 would be 100 milliseconds) since the last save, the engine loops over the `dirty_objects` set 
+
 
 FIXME: How to deal with very large data structures?

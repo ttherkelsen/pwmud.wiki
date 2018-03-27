@@ -1,12 +1,12 @@
 Object Persistance
 ------------------
 
-Only PWMUD objects are saved.
+Only [PWMUD objects](PWMUD-Objects) are saved.
 
-A PWMUD object is a standard Python object that extends the Core (FIXME: link to manual describing methods etc)
+A [PWMUD object](PWMUD-Objects) is a standard Python object that extends the Core 
 object and has been instantiated through using one of the object efuns such as [`create_object()`](create_object).
 
-The Core object uses a mechanism (to be decided how exactly) which
+The Core object uses a mechanism (see blow) which
 allows each object to maintain a list of which of its attributes have
 been changed since the last save and thus need to be saved the next
 time it is the object's turn to be saved.

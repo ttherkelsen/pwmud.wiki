@@ -28,6 +28,8 @@ factors:
   longer an object has been pending a save, the higher priority it
   will get in the save queue.
 
+- Has the object been saved recently?  To avoid excessively writing to disk for changes that are invalidated instantly anyway, there is an embargo period after a save, during which an object won't be saved, even if it otherwise qualifies for saving.
+
 - All objects are saved as part of a normal shutdown of the engine.
 
 When an object is saved, the data is created in a new file associated to the object.

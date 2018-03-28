@@ -12,7 +12,7 @@ been changed since the last save and thus need to be saved the next
 time it is the object's turn to be saved.
 
 Objects do not decide when they get saved, the engine decides this, as
-part of its core game loop.  The exact time depends on a number of
+part of its core game loop.  The exact timing of when this happens, depends on a number of
 factors:
 
 - How many objects has been changed?  The engine will only save up to
